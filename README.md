@@ -17,7 +17,7 @@
 ## 🚀 SOBRE A GABI
 - 🔗 Estudo principalmente com APIs, Webhooks e integrações entre sistemas
 - 🗄️ Desenvolvimento de Stored Procedures, Scripts e Jobs em SQL Server
-- 🌐 Desenvolvimento Front-end, HTML e CSS
+- 🌐 Desenvolvimento Front-end com JavaScript, HTML e CSS
 - 🐍 Desenvolvimento de soluções e automações utilizando Python
 - 📚 Perfil autodidata, com preferência por aprendizado através de documentação técnica
 - 🇺🇸 Inglês Intermediário
@@ -31,7 +31,7 @@
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=js,react,html,css,bootstrap,tailwind" />
 
 ### Banco de Dados
 
