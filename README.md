@@ -20,6 +20,7 @@
 - 🌐 Desenvolvimento Front-end com JavaScript, HTML e CSS
 - 🐍 Desenvolvimento de soluções e automações utilizando Python
 - 📚 Perfil autodidata, com preferência por aprendizado através de documentação técnica
+- 🤖 Uso o OpenAI Codex como apoio para escrever e revisar código e para documentar projetos.
 - 🇺🇸 Inglês Intermediário
 
 ## 🛠 Skills
