@@ -4,7 +4,7 @@
 
 ### Estudante de Sistemas da Informação
 
- Desenvolvedora de software iniciante com foco inicial em C#, buscando aprender sobre integração de sistemas e APIs, além do uso responsável de agentes de IA como o Codex.
+ Desenvolvedora de software iniciante com foco inicial em C#, buscando aprender sobre integração de sistemas e APIs.
 
 [![Portfólio de Gabriella Caetano](https://img.shields.io/badge/Portf%C3%B3lio-Gabriella%20Caetano-6800F7?style=for-the-badge)](https://gathisxj.github.io/portifolio_gabi/)
 
@@ -20,7 +20,6 @@
 - 🌐 Desenvolvimento Front-end com JavaScript, HTML e CSS
 - 🐍 Desenvolvimento de soluções e automações utilizando Python
 - 📚 Perfil autodidata, com preferência por aprendizado através de documentação técnica
-- 🤖 Uso o OpenAI Codex como apoio para escrever e revisar código e para documentar projetos.
 - 🇺🇸 Inglês Intermediário
 
 ## 🛠 Skills
@@ -45,6 +44,8 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
 
 **APIs REST • FTP/SFTP • Metodologias Ágeis**
+
+![OpenAI Codex](https://img.shields.io/badge/OpenAI-Codex-493B66?style=for-the-badge&logo=gnometerminal&logoColor=white)
 
 </div>
 
