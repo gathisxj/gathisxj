@@ -41,11 +41,9 @@
 
 ### Ferramentas e Infraestrutura
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /> <img src="assets/codex.svg" width="48" height="48" alt="OpenAI Codex" title="OpenAI Codex" /> <img src="https://skillicons.dev/icons?i=github,vscode,visualstudio" height="48" alt="GitHub, Visual Studio Code e Visual Studio" />
 
 **APIs REST • FTP/SFTP • Metodologias Ágeis**
-
-![OpenAI Codex](https://img.shields.io/badge/OpenAI-Codex-493B66?style=for-the-badge&logo=gnometerminal&logoColor=white)
 
 </div>
 
